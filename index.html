@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>AI Calorie Tracker</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🍎 AI Calorie Tracker</h1>
+    </header>
+
+    <main>
+      <div id="summary">
+        <h2>Today’s Summary</h2>
+        <p id="calories">0 / 0 kcal</p>
+      </div>
+
+      <div id="actions">
+        <input id="food-input" type="text" placeholder="Enter food..." />
+        <input id="portion-input" type="number" placeholder="grams/ml" />
+        <button id="add-btn">Add Food</button>
+      </div>
+
+      <div id="photo-upload">
+        <button id="photo-btn">Take a Photo of Meal</button>
+        <input type="file" id="photo-input" accept="image/*" capture="environment" style="display:none;">
+      </div>
+
+      <div id="user-settings">
+        <input id="age" type="number" placeholder="Age" />
+        <input id="height" type="number" placeholder="Height (cm)" />
+        <input id="weight" type="number" placeholder="Weight (kg)" />
+        <select id="gender">
+          <option value="">Gender</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+        <select id="activity">
+          <option value="">Activity Level</option>
+          <option value="1.2">Sedentary</option>
+          <option value="1.375">Light</option>
+          <option value="1.55">Moderate</option>
+          <option value="1.725">Active</option>
+        </select>
+        <button id="set-btn">Save Settings</button>
+      </div>
+
+      <ul id="log"></ul>
+    </main>
+  </div>
+</body>
+</html>
